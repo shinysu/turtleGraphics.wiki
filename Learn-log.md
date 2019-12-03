@@ -1,4 +1,3 @@
-`# Learn log`
 
 I started by hand drawing the squares in paper. Tried to find out if there is any recurring pattern.
 
